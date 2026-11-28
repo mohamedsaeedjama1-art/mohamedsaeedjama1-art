@@ -104,7 +104,7 @@ A compact Python experiment: one file, one prompt — a focused image-generation
 
 <a href="https://github.com/mohamedsaeedjama1-art"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/mohamed-saed-414a1a452/?skipRedirect=true&contentTrackingId=2%2Fh1FQY4QJW15F%2BkZIj7mQ%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mohamedsaeedjama1@gmail.com" aria-label="Email">Email</a>
+<a href="mailto:mohamedsaeedjama1@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.instagram.com/muhazz_01?fqnt=MWx1YnB6YzVudmJncg=="><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
